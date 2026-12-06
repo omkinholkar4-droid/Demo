@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gogol's Stories — Fractional CMO & Brand Strategy Agency</title>
+  <meta name="description" content="Your business has a story that sells. Gogol's Stories is a Fractional CMO and brand strategy agency that fixes your narrative so marketing works on its own." />
+
+  <!-- Modern Agency Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --yellow: #FFD600;
+      --yellow-bright: #FFE436;
+      --yellow-soft: #FFF8CC;
+      --white: #FFFFFF;
+      --off-white: #F9F9F7;
+      --ink: #0D0D0D;
+      --ink-muted: #4A4A4A;
+      --border: #E5E5E0;
+      --border-dark: rgba(13, 13, 13, 0.16);
+      --radius-sm: 6px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --shadow-hard: 6px 6px 0px #0D0D0D;
+      --shadow-hard-sm: 4px 4px 0px #0D0D0D;
+      --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+    }
+
+    .font-serif-accent {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border-radius: 999px;
+      cursor: pointer;
+      border: 2px solid var(--ink);
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+    }
+
+    .btn-primary {
+      background-color: var(--yellow);
+      color: var(--ink);
+      box-shadow: var(--shadow-hard-sm);
+    }
+
+    .btn-primary:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px var(--ink);
+      background-color: var(--yellow-bright);
+    }
+
+    .btn-dark {
+      background-color: var(--ink);
+      color: var(--white);
+      box-shadow: 4px 4px 0px var(--yellow);
+    }
+
+    .btn-dark:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px var(--yellow);
+    }
+
+    .btn-outline {
+      background-color: var(--white);
+      color: var(--ink);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--yellow-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Eyebrow Tags */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      background-color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-yellow {
+      background-color: var(--yellow);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--ink);
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.03em;
+    }
+
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      background-color: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: 2px 2px 0px var(--ink);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 32px;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.94rem;
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2.5px;
+      background-color: var(--yellow);
+      transition: width var(--transition);
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 80px 0 72px;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(255, 214, 0, 0.35) 0%, transparent 45%),
+        var(--white);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 6vw, 4.9rem);
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .highlight-sells {
+      position: relative;
+      display: inline-block;
+      z-index: 1;
+      padding: 0 6px;
+    }
+
+    .highlight-sells::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 6px;
+      height: 36%;
+      background-color: var(--yellow);
+      z-index: -1;
+      transform: skewX(-6deg);
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      color: var(--ink-muted);
+      max-width: 560px;
+      margin-bottom: 36px;
+      line-height: 1.55;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+
+    .hero-proof {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 28px;
+      border-top: 1.5px dashed var(--border-dark);
+    }
+
+    .proof-item strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.65rem;
+      line-height: 1.1;
+    }
+
+    .proof-item span {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* Hero Right Visual Card */
+    .hero-card {
+      background-color: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-hard);
+      position: relative;
+    }
+
+    .hero-card-badge {
+      position: absolute;
+      top: -16px;
+      right: 24px;
+      background: var(--ink);
+      color: var(--yellow);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 8px 14px;
+      border-radius: 999px;
+    }
+
+    .narrative-meter {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .meter-label {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .meter-bar {
+      height: 12px;
+      background: var(--off-white);
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+      background: var(--yellow);
+      border-right: 1.5px solid var(--ink);
+      width: 0;
+      transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-quote-box {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .hero-quote-box p {
+      font-size: 0.98rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero-quote-meta {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Ticker Strip */
+    .marquee-strip {
+      background-color: var(--ink);
+      color: var(--yellow);
+      padding: 14px 0;
+      overflow: hidden;
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 48px;
+      white-space: nowrap;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      animation: marquee 24s linear infinite;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* Our Story Section (Bold Yellow Canvas) */
+    .our-story {
+      background-color: var(--yellow);
+      padding: 96px 0;
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .story-headline {
+      font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+      margin-bottom: 20px;
+    }
+
+    .story-cards {
+      display: grid;
+      gap: 20px;
+    }
+
+    .story-card {
+      background-color: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-hard-sm);
+    }
+
+    .story-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .story-tag {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border: 1.5px solid var(--ink);
+      border-radius: 6px;
+    }
+
+    .tag-problem {
+      background: #FFF0F0;
+    }
+
+    .tag-truth {
+      background: var(--yellow);
+    }
+
+    .story-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+    }
+
+    .story-card p {
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+    }
+
+    .story-lead {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    /* Core Philosophy Section */
+    .philosophy {
+      padding: 96px 0;
+      background-color: var(--white);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .section-header-center {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 60px;
+    }
+
+    .section-header-center h2 {
+      font-size: clamp(2.2rem, 4.2vw, 3.5rem);
+      margin-bottom: 18px;
+    }
+
+    .section-header-center p {
+      font-size: 1.12rem;
+      color: var(--ink-muted);
+    }
+
+    .comparison-banner {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 24px;
+      align-items: stretch;
+      margin-bottom: 56px;
+    }
+
+    .comp-box {
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+
+    .comp-before {
+      background: var(--off-white);
+    }
+
+    .comp-after {
+      background: var(--yellow);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .comp-arrow {
+      display: grid;
+      place-items: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      width: 54px;
+      height: 54px;
+      align-self: center;
+      background: var(--ink);
+      color: var(--yellow);
+      border-radius: 50%;
+    }
+
+    .comp-box h3 {
+      font-size: 1.35rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .comp-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .comp-list li {
+      display: flex;
+      gap: 10px;
+      font-size: 0.97rem;
+      font-weight: 500;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .pillar-card {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hard-sm);
+    }
+
+    .pillar-num {
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .pillar-card p {
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Track Record / Growth Trajectory */
+    .track-record {
+      padding: 96px 0;
+      background-color: var(--off-white);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .track-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+
+    .track-header h2 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      max-width: 650px;
+    }
+
+    .case-tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .case-tab {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 2px solid var(--ink);
+      background: var(--white);
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: background-color var(--transition);
+    }
+
+    .case-tab.active {
+      background: var(--yellow);
+      box-shadow: 3px 3px 0px var(--ink);
+    }
+
+    .case-showcase {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-hard);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .case-stage-badge {
+      display: inline-block;
+      background: var(--yellow);
+      border: 1.5px solid var(--ink);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .case-showcase h3 {
+      font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+      margin-bottom: 16px;
+    }
+
+    .case-narrative {
+      color: var(--ink-muted);
+      font-size: 1.02rem;
+      margin-bottom: 24px;
+    }
+
+    .trajectory-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1.5px dashed var(--border-dark);
+    }
+
+    .traj-step span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .traj-step strong {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.95rem;
+    }
+
+    .case-metrics-panel {
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .metric-row {
+      background: var(--white);
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .metric-row strong {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .metric-row span {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-align: right;
+      max-width: 160px;
+    }
+
+    /* Services / Fractional CMO Engagement */
+    .services {
+      padding: 96px 0;
+      background-color: var(--white);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card.featured {
+      background-color: var(--yellow);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .service-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      font-size: 1rem;
+    }
+
+    .service-card.featured .service-desc {
+      color: var(--ink);
+    }
+
+    .service-bullets {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .service-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-weight: 500;
+      font-size: 0.96rem;
+    }
+
+    .check-badge {
+      display: inline-grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      background: var(--ink);
+      color: var(--yellow);
+      border-radius: 50%;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* CTA & Interactive Audit Form */
+    .cta-section {
+      padding: 96px 0;
+      background: linear-gradient(180deg, var(--white) 0%, var(--yellow-soft) 100%);
+    }
+
+    .cta-box {
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 56px;
+      box-shadow: var(--shadow-hard);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+      margin-bottom: 18px;
+    }
+
+    .cta-box p {
+      font-size: 1.08rem;
+      margin-bottom: 24px;
+    }
+
+    .audit-form {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.86rem;
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--ink);
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      background: var(--white);
+      transition: box-shadow var(--transition);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      box-shadow: 3px 3px 0px var(--yellow);
+    }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 24px 12px;
+    }
+
+    .form-success h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: var(--white);
+      padding: 56px 0 32px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      margin-bottom: 24px;
+    }
+
+    .footer-brand p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.92rem;
+      margin-top: 8px;
+      max-width: 340px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .footer-links a:hover {
+      color: var(--yellow);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Mobile Drawer */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 76px;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border-bottom: 2px solid var(--ink);
+      padding: 24px;
+      z-index: 99;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .story-grid,
+      .case-showcase,
+      .cta-box,
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .comparison-banner {
+        grid-template-columns: 1fr;
+      }
+
+      .comp-arrow {
+        transform: rotate(90deg);
+        margin: 0 auto;
+      }
+
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav ul,
+      .nav-actions .btn {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .cta-box,
+      .case-showcase,
+      .service-card {
+        padding: 28px;
+      }
+
+      .trajectory-steps {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">G</span>
+        <span>Gogol's Stories</span>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#our-story">Our Story</a></li>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#track-record">Track Record</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#book-audit" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">
+          Fix Your Story →
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#our-story" onclick="closeMobileMenu()">Our Story</a>
+    <a href="#philosophy" onclick="closeMobileMenu()">Philosophy</a>
+    <a href="#track-record" onclick="closeMobileMenu()">Track Record</a>
+    <a href="#services" onclick="closeMobileMenu()">Services</a>
+    <a href="#book-audit" class="btn btn-primary" onclick="closeMobileMenu()">Book a Narrative Audit →</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow eyebrow-yellow">
+          <span class="dot"></span>
+          Fractional CMO &amp; Brand Strategy Agency
+        </span>
+        <h1>
+          Your Business Has a Story That <span class="highlight-sells">Sells.</span>
+        </h1>
+        <p class="hero-sub">
+          Most companies burn budget trying to out-spend a weak narrative. At <strong>Gogol's Stories</strong>, we pair executive Fractional CMO leadership with razor-sharp brand strategy so your market listens, remembers, and converts.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#book-audit" class="btn btn-primary">Book a Narrative Audit →</a>
+          <a href="#track-record" class="btn btn-outline">See Client Scaling</a>
+        </div>
+
+        <div class="hero-proof">
+          <div class="proof-item">
+            <strong>3.8x</strong>
+            <span>Avg. Pipeline Velocity</span>
+          </div>
+          <div class="proof-item">
+            <strong>$120M+</strong>
+            <span>Client Revenue Influenced</span>
+          </div>
+          <div class="proof-item">
+            <strong>-41%</strong>
+            <span>Average Drop in CAC</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="hero-card-badge">The Narrative Shift</span>
+        <div class="narrative-meter">
+          <div class="meter-label">
+            <span>Generic Marketing Noise</span>
+            <span>18% Recall</span>
+          </div>
+          <div class="meter-bar">
+            <div class="meter-fill" data-width="18%" style="background: #E5E5E0;"></div>
+          </div>
+        </div>
+
+        <div class="narrative-meter">
+          <div class="meter-label">
+            <span>Category-Defining Story + CMO</span>
+            <span>92% Resonance</span>
+          </div>
+          <div class="meter-bar">
+            <div class="meter-fill" data-width="92%"></div>
+          </div>
+        </div>
+
+        <div class="hero-quote-box">
+          <p>"Once Gogol's Stories rebuilt our positioning, our paid CAC dropped by half—and inbound enterprise deals started closing before the second call."</p>
+          <div class="hero-quote-meta">
+            <span><strong>Series B SaaS Founder</strong></span>
+            <span>Awareness → $18M ARR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bold Value Ticker -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>★ Fix the Story, Marketing Works on Its Own</span>
+      <span>★ Fractional CMO Leadership</span>
+      <span>★ Brand Architecture That Converts</span>
+      <span>★ From Basic Awareness to Massive Growth</span>
+      <span>★ Fix the Story, Marketing Works on Its Own</span>
+      <span>★ Fractional CMO Leadership</span>
+      <span>★ Brand Architecture That Converts</span>
+      <span>★ From Basic Awareness to Massive Growth</span>
+    </div>
+  </div>
+
+  <!-- Our Story Section -->
+  <section class="our-story" id="our-story">
+    <div class="container story-grid">
+      <div class="reveal">
+        <span class="eyebrow">
+          <span class="dot"></span>
+          Our Story
+        </span>
+        <h2 class="story-headline">
+          You don't have a marketing problem. You have a <span class="font-serif-accent" style="text-decoration: underline;">story</span> problem.
+        </h2>
+        <p class="story-lead">
+          We founded <strong>Gogol's Stories</strong> after watching brilliant founders pour millions into performance ads, SEO agencies, and outbound SDRs—only to stall.
+        </p>
+        <p style="font-size: 1rem; color: var(--ink); opacity: 0.88;">
+          The channels weren't broken. The story was. When prospects can't articulate why you matter within five seconds, every click costs more and every sales cycle drags longer.
+        </p>
+      </div>
+
+      <div class="story-cards reveal">
+        <div class="story-card">
+          <div class="story-card-header">
+            <span class="story-tag tag-problem">The Usual Trap</span>
+            <strong>01</strong>
+          </div>
+          <h3>Louder Tactics on a Blurry Message</h3>
+          <p>Hiring three agencies to run ads, redesign landing pages, and blast cold emails without a unified narrative only amplifies confusion faster.</p>
+        </div>
+
+        <div class="story-card">
+          <div class="story-card-header">
+            <span class="story-tag tag-truth">Why Gogol's Stories Exists</span>
+            <strong>02</strong>
+          </div>
+          <h3>Strategy &amp; Story Under One Fractional Roof</h3>
+          <p>We act as your embedded Chief Marketing Officer and Narrative Strategist—aligning product truth, market tension, and revenue execution into one unstoppable engine.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Philosophy Section -->
+  <section class="philosophy" id="philosophy">
+    <div class="container">
+      <div class="section-header-center reveal">
+        <span class="eyebrow eyebrow-yellow">
+          <span class="dot"></span>
+          Core Philosophy
+        </span>
+        <h2>Fix the narrative, and marketing works on its own.</h2>
+        <p>
+          When your positioning hits a nerve, prospects lean in. Paid media gets cheaper, referrals multiply, and your sales team stops pitching features and starts owning the category.
+        </p>
+      </div>
+
+      <div class="comparison-banner reveal">
+        <div class="comp-box comp-before">
+          <h3>✕ Before Fixing the Story</h3>
+          <ul class="comp-list">
+            <li><span>•</span> Rising ad costs with shrinking conversion rates</li>
+            <li><span>•</span> Prospects comparing you purely on price</li>
+            <li><span>•</span> Disconnected messaging across decks, site &amp; sales</li>
+            <li><span>•</span> Growth stalls the moment ad spend pauses</li>
+          </ul>
+        </div>
+
+        <div class="comp-arrow">→</div>
+
+        <div class="comp-box comp-after">
+          <h3>✓ After Fixing the Story</h3>
+          <ul class="comp-list">
+            <li><span>★</span> Immediate clarity that turns cold traffic into buyers</li>
+            <li><span>★</span> Category authority that commands premium pricing</li>
+            <li><span>★</span> One compounding narrative across every touchpoint</li>
+            <li><span>★</span> Organic demand &amp; word-of-mouth multiply growth</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pillars-grid reveal">
+        <div class="pillar-card">
+          <span class="pillar-num">01</span>
+          <h3>Narrative Diagnosis</h3>
+          <p>We interview your founders, top customers, and lost deals to uncover the undeniable story only your brand can credibly own.</p>
+        </div>
+
+        <div class="pillar-card">
+          <span class="pillar-num">02</span>
+          <h3>Strategic Architecture</h3>
+          <p>We rebuild your positioning, messaging hierarchy, and category framing so every headline, pitch deck, and campaign speaks with one sharp voice.</p>
+        </div>
+
+        <div class="pillar-card">
+          <span class="pillar-num">03</span>
+          <h3>Fractional CMO Execution</h3>
+          <p>We don't hand over a PDF and walk away. We lead your marketing team, align agencies, and drive measurable revenue milestones.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Track Record Section -->
+  <section class="track-record" id="track-record">
+    <div class="container">
+      <div class="track-header reveal">
+        <div>
+          <span class="eyebrow eyebrow-yellow">
+            <span class="dot"></span>
+            Proven Track Record
+          </span>
+          <h2>From basic awareness to massive growth.</h2>
+        </div>
+
+        <div class="case-tabs" role="tablist" aria-label="Client Case Studies">
+          <button class="case-tab active" data-case="saas">B2B SaaS Scale</button>
+          <button class="case-tab" data-case="d2c">Consumer Brand</button>
+          <button class="case-tab" data-case="fintech">Fintech Enterprise</button>
+        </div>
+      </div>
+
+      <div class="case-showcase reveal" id="caseShowcase">
+        <div>
+          <span class="case-stage-badge" id="caseBadge">Case Study 01 · B2B SaaS</span>
+          <h3 id="caseTitle">Repositioned a crowded workflow tool into a category leader—scaling from $1.8M to $14M ARR.</h3>
+          <p class="case-narrative" id="caseDesc">
+            When they came to Gogol's Stories, buyers saw them as "just another productivity app." We uncovered a high-stakes compliance angle, rewrote their homepage and outbound narrative, and led their demand engine as Fractional CMO.
+          </p>
+
+          <div class="trajectory-steps">
+            <div class="traj-step">
+              <span>Phase 1 · Awareness</span>
+              <strong id="step1">Founder-led traction, flat inbound</strong>
+            </div>
+            <div class="traj-step">
+              <span>Phase 2 · Narrative Fix</span>
+              <strong id="step2">Owned "Zero-Risk Ops" category</strong>
+            </div>
+            <div class="traj-step">
+              <span>Phase 3 · Massive Growth</span>
+              <strong id="step3">7.7x ARR in 18 months</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-metrics-panel">
+          <div class="metric-row">
+            <strong id="metric1Val">7.7x</strong>
+            <span id="metric1Label">ARR growth within 18 months</span>
+          </div>
+          <div class="metric-row">
+            <strong id="metric2Val">-44%</strong>
+            <span id="metric2Label">Reduction in Customer Acquisition Cost</span>
+          </div>
+          <div class="metric-row">
+            <strong id="metric3Val">3.2x</strong>
+            <span id="metric3Label">Increase in organic demo requests</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header-center reveal">
+        <span class="eyebrow">
+          <span class="dot"></span>
+          How We Work
+        </span>
+        <h2>Two ways to partner with Gogol's Stories.</h2>
+        <p>Start with a focused narrative sprint or embed us as your Fractional CMO to lead the entire growth engine.</p>
+      </div>
+
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div>
+            <span class="eyebrow" style="margin-bottom: 16px;">4–6 Week Sprint</span>
+            <h3>The Narrative Overhaul</h3>
+            <p class="service-desc">
+              Ideal for founders preparing to scale, raise capital, or break out of a growth plateau with an undeniable brand story.
+            </p>
+            <ul class="service-bullets">
+              <li><span class="check-badge">✓</span> Deep customer &amp; market narrative audit</li>
+              <li><span class="check-badge">✓</span> Core positioning &amp; category framing playbook</li>
+              <li><span class="check-badge">✓</span> Homepage copy, pitch narrative &amp; messaging matrix</li>
+              <li><span class="check-badge">✓</span> 90-day GTM rollout roadmap for your team</li>
+            </ul>
+          </div>
+          <a href="#book-audit" class="btn btn-outline">Start a Narrative Sprint →</a>
+        </div>
+
+        <div class="service-card featured">
+          <div>
+            <span class="eyebrow" style="margin-bottom: 16px;">Ongoing Leadership</span>
+            <h3>Fractional CMO &amp; Scale</h3>
+            <p class="service-desc">
+              For ambitious companies ready to turn their new narrative into compounding revenue, pipeline, and brand equity.
+            </p>
+            <ul class="service-bullets">
+              <li><span class="check-badge">✓</span> Embedded Fractional CMO executive leadership</li>
+              <li><span class="check-badge">✓</span> Full-funnel brand &amp; demand strategy ownership</li>
+              <li><span class="check-badge">✓</span> Management of internal marketers &amp; external agencies</li>
+              <li><span class="check-badge">✓</span> Weekly growth sprints tied to pipeline &amp; CAC</li>
+            </ul>
+          </div>
+          <a href="#book-audit" class="btn btn-dark">Apply for Fractional CMO →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & Interactive Audit Form -->
+  <section class="cta-section" id="book-audit">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div>
+          <span class="eyebrow">
+            <span class="dot"></span>
+            Free 30-Min Diagnostic
+          </span>
+          <h2>Ready for a story that sells itself?</h2>
+          <p>
+            Tell us where your growth is stalling. We'll audit your current messaging live on a 30-minute call and show you the exact narrative shifts that will unlock scale.
+          </p>
+          <p style="font-weight: 700; font-size: 0.95rem;">
+            ★ No fluff decks. Direct executive strategy with Gogol's Stories leadership.
+          </p>
+        </div>
+
+        <div class="audit-form">
+          <form id="auditForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Alex Rivera" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" placeholder="alex@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="stage">Current Business Stage</label>
+              <select id="stage" required>
+                <option value="" disabled selected>Select your stage...</option>
+                <option value="early">Early Traction ($500K – $2M)</option>
+                <option value="scaling">Scaling Up ($2M – $10M)</option>
+                <option value="enterprise">Established ($10M+)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="challenge">What feels broken in your marketing right now?</label>
+              <textarea id="challenge" rows="2" placeholder="e.g., Paid ads are expensive, prospects don't 'get' what makes us different..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Request My Narrative Audit →
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <span class="eyebrow eyebrow-yellow" style="margin-bottom: 14px;">Request Received</span>
+            <h3>Your story audit is in motion.</h3>
+            <p style="color: var(--ink-muted); margin-bottom: 20px;">
+              Thanks! A partner at Gogol's Stories will review your site and send over calendar times within 24 hours.
+            </p>
+            <button class="btn btn-outline" onclick="resetForm()">Send another inquiry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" style="color: var(--white);">
+            <span class="logo-mark" style="color: var(--ink);">G</span>
+            <span>Gogol's Stories</span>
+          </a>
+          <p>Fractional CMO &amp; Brand Strategy Agency. Fixing the narrative so marketing works on its own.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#our-story">Our Story</a>
+          <a href="#philosophy">Philosophy</a>
+          <a href="#track-record">Track Record</a>
+          <a href="#services">Services</a>
+          <a href="#book-audit">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Gogol's Stories. All rights reserved.</span>
+        <span>Built for brands with a story worth scaling.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic Copyright Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    mobileToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+    }
+
+    // Animate Hero Narrative Meters on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => {
+        document.querySelectorAll('.meter-fill').forEach((bar) => {
+          bar.style.width = bar.getAttribute('data-width');
+        });
+      }, 250);
+    });
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Interactive Case Study Tabs
+    const caseData = {
+      saas: {
+        badge: 'Case Study 01 · B2B SaaS',
+        title: 'Repositioned a crowded workflow tool into a category leader—scaling from $1.8M to $14M ARR.',
+        desc: 'When they came to Gogol\'s Stories, buyers saw them as "just another productivity app." We uncovered a high-stakes compliance angle, rewrote their homepage and outbound narrative, and led their demand engine as Fractional CMO.',
+        step1: 'Founder-led traction, flat inbound',
+        step2: 'Owned "Zero-Risk Ops" category',
+        step3: '7.7x ARR in 18 months',
+        m1v: '7.7x',
+        m1l: 'ARR growth within 18 months',
+        m2v: '-44%',
+        m2l: 'Reduction in Customer Acquisition Cost',
+        m3v: '3.2x',
+        m3l: 'Increase in organic demo requests'
+      },
+      d2c: {
+        badge: 'Case Study 02 · Consumer Brand',
+        title: 'Turned a stagnant paid-ad brand into a cultural staple with 4.2x organic brand search.',
+        desc: 'Rising Meta CPAs had squeezed margins to zero. We replaced discount-driven ads with an emotional origin story and creator-led narrative—making earned media and repeat buyers their #1 growth lever.',
+        step1: 'Heavy reliance on paid discounts',
+        step2: 'Built iconic brand ritual story',
+        step3: 'Scaled to $28M annual run-rate',
+        m1v: '4.2x',
+        m1l: 'Surge in branded organic search',
+        m2v: '+64%',
+        m2l: 'Lift in 90-day customer repeat rate',
+        m3v: '$28M',
+        m3l: 'Annual revenue run-rate achieved'
+      },
+      fintech: {
+        badge: 'Case Study 03 · Fintech Enterprise',
+        title: 'Cut enterprise sales cycles in half by unifying product complexity into one crisp story.',
+        desc: 'Their sales team spent 45 minutes just explaining what the platform did. As Fractional CMO, we distilled four technical products into a single CFO-friendly ROI narrative across web, PR, and sales decks.',
+        step1: '6-month confused sales cycles',
+        step2: 'Unified CFO value narrative',
+        step3: 'Closed 19 Tier-1 enterprise deals',
+        m1v: '52%',
+        m1l: 'Faster enterprise deal velocity',
+        m2v: '4.1x',
+        m2l: 'Qualified enterprise pipeline',
+        m3v: '19',
+        m3l: 'Fortune-500 logos signed'
+      }
+    };
+
+    const tabs = document.querySelectorAll('.case-tab');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        const data = caseData[tab.getAttribute('data-case')];
+        document.getElementById('caseBadge').textContent = data.badge;
+        document.getElementById('caseTitle').textContent = data.title;
+        document.getElementById('caseDesc').textContent = data.desc;
+        document.getElementById('step1').textContent = data.step1;
+        document.getElementById('step2').textContent = data.step2;
+        document.getElementById('step3').textContent = data.step3;
+        document.getElementById('metric1Val').textContent = data.m1v;
+        document.getElementById('metric1Label').textContent = data.m1l;
+        document.getElementById('metric2Val').textContent = data.m2v;
+        document.getElementById('metric2Label').textContent = data.m2l;
+        document.getElementById('metric3Val').textContent = data.m3v;
+        document.getElementById('metric3Label').textContent = data.m3l;
+      });
+    });
+
+    // Interactive Audit Form Submission
+    const auditForm = document.getElementById('auditForm');
+    const formSuccess = document.getElementById('formSuccess');
+
+    auditForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      auditForm.style.display = 'none';
+      formSuccess.style.display = 'block';
+    });
+
+    function resetForm() {
+      auditForm.reset();
+      formSuccess.style.display = 'none';
+      auditForm.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
